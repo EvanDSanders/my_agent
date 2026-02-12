@@ -5,7 +5,7 @@ MyAgent is a AI agent app for the Pebble smartwatches. It uses the dictation API
 
 The AI agent will interpret the message and it's steps and responses will be streamed back in real time.
 
-This is the client, see the server at \<WIP>.
+This is the client, see the server at https://github.com/EvanDSanders/my_agent_server.
 
 *: Transcription is handled the Pebble Core app, the raw audio can not be sent to an external application. 
 
