@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "*.embeddedhtml": "html",
+        "my_agent.h": "c",
+        "format": "c",
+        "map_range.h": "c",
+        "cstdlib": "c",
+        "compare": "c",
+        "cstdint": "c",
+        "gallery.h": "c",
+        "iterator": "c",
+        "string.h": "c"
+    }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "my_agent",
+  "author": "FuzzyExpress",
+  "version": "0.1.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "MyAgent",
+    "uuid": "21912c39-0590-410d-bf01-6ae748213826",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [
+      "AgentStart",
+      "AgentStop",
+      "AgentTool",
+      "AgentMessage",
+      "UserMessage",
+      "UserStop"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IN_BOUND_IMAGE",
+          "file": "in_bound.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "OUT_BOUND_IMAGE",
+          "file": "out_bound.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "SEARCH_IMAGE",
+          "file": "search.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "TOOL_IMAGE",
+          "file": "tool.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "ERROR_IMAGE",
+          "file": "error.png"
+        }
+      ]
+    }
+  }
+}

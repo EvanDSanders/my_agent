@@ -1,0 +1,8 @@
+{
+    "AgentMessage": 10003,
+    "AgentStart": 10000,
+    "AgentStop": 10001,
+    "AgentTool": 10002,
+    "UserMessage": 10004,
+    "UserStop": 10005
+}
